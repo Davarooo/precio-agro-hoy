@@ -46,6 +46,11 @@
    "week_start": "2026-11-16",
    "alfalfa_ton": 270.0,
    "grass_ton": 156.0
+  },
+  {
+   "week_start": "2026-11-30",
+   "alfalfa_ton": 275.0,
+   "grass_ton": 182.0
   }
  ]
 }

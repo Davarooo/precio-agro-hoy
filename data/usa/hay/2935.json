@@ -3,31 +3,31 @@
  "path": "nebraska",
  "slug": 2935,
  "report_title": "Nebraska Direct Hay Report",
- "week_start": "2026-11-16",
- "week_end": "2026-11-20",
- "published": "2026-11-19",
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-04",
+ "published": "2026-12-03",
  "stale": false,
- "narrative": "Compared to last report most reported forages sold steady except grass hay sold steady to 5.00 higher. Demand was moderate to good.  Some of the higher priced alfalfa hay continues to go to Wyoming ranchers. Corn stalks are going up in a rather slow pace for this time of year. But, crops have been slower to come out than previous years.  Some producers are hoping to have final cutting of alfalfa done by next week before a chance of moisture comes along.   Still acres of cane and millet hay to get dried down and baled.    A week early, Have a Happy Thanksgiving!",
+ "narrative": "Compared to last report all reported forages sold steady.   Demand was moderate to good. Best demand is from out-of-state buyers with hay going into Wyoming or other drought locations. How much hay will be carried over into the New Year was a huge topic on the calls this week.  Hay marketing has taken place every month through this year's production so it has been rather hard to gauge what will be left come spring. Several thousand bales of cornstalks have been made this fall across the state that will help take some pressure off the regular hay market especially for hay going to feedlots. Sleeper cards in the marketplace will be winter snow, when the state receives it. Grazing could get covered up and additional feed will be needed for all livestock. At that time, should be able to know what is left around for available hay, time will tell.",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/2935",
  "summary": {
   "alfalfa_ton": {
-   "median": 270.0,
-   "low": 150.0,
+   "median": 275.0,
+   "low": 180.0,
    "high": 420.0,
-   "rows": 11
+   "rows": 12
   },
   "grass_ton": {
-   "median": 156.0,
+   "median": 182.0,
    "low": 110.0,
-   "high": 220.0,
-   "rows": 4
+   "high": 210.0,
+   "rows": 5
   },
   "small_bale": {
    "median": 10.0,
    "low": 10.0,
-   "high": 12.5,
-   "rows": 3
+   "high": 10.0,
+   "rows": 2
   },
   "round_bale": {
    "median": 130.0,
@@ -40,28 +40,28 @@
   {
    "region": "Central",
    "hay": "Alfalfa",
-   "quality": "Good",
-   "package": "Large Round",
-   "sale": "Trade",
+   "quality": "",
+   "package": "Ground",
+   "sale": "Ask",
    "unit": "Per Ton",
-   "low": 180.0,
-   "high": 190.0,
-   "avg": 185.0,
-   "freight": "F.O.B.",
+   "low": 260.0,
+   "high": 260.0,
+   "avg": null,
+   "freight": "Delivered",
    "use": ""
   },
   {
    "region": "Central",
    "hay": "Alfalfa",
-   "quality": "Premium",
+   "quality": "Good",
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 240.0,
-   "high": 240.0,
-   "avg": 240.0,
+   "low": 185.0,
+   "high": 190.0,
+   "avg": 186.43,
    "freight": "F.O.B.",
-   "use": "Farm/Ranch"
+   "use": ""
   },
   {
    "region": "Central",
@@ -70,22 +70,9 @@
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 110.0,
-   "high": 110.0,
-   "avg": 110.0,
-   "freight": "Delivered",
-   "use": "Feedlot"
-  },
-  {
-   "region": "Central",
-   "hay": "Corn Stalk",
-   "quality": "",
-   "package": "Large Round",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 90.0,
-   "high": 90.0,
-   "avg": 90.0,
+   "low": 70.0,
+   "high": 95.0,
+   "avg": 84.23,
    "freight": "F.O.B.",
    "use": "Feedlot"
   },
@@ -161,22 +148,9 @@
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 150.0,
-   "high": 150.0,
-   "avg": 150.0,
-   "freight": "F.O.B.",
-   "use": ""
-  },
-  {
-   "region": "East",
-   "hay": "Alfalfa",
-   "quality": "Premium",
-   "package": "Small Square",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 12.5,
-   "high": 12.5,
-   "avg": 12.5,
+   "low": 180.0,
+   "high": 180.0,
+   "avg": 180.0,
    "freight": "F.O.B.",
    "use": ""
   },
@@ -209,28 +183,15 @@
   {
    "region": "East",
    "hay": "Grass",
-   "quality": "Good/Premium",
-   "package": "Large Square 3x4",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 180.0,
-   "high": 180.0,
-   "avg": 180.0,
-   "freight": "F.O.B.",
-   "use": ""
-  },
-  {
-   "region": "East",
-   "hay": "Grass",
-   "quality": "Utility/Fair",
+   "quality": "Good",
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 130.0,
-   "high": 130.0,
-   "avg": 130.0,
+   "low": 170.0,
+   "high": 170.0,
+   "avg": 170.0,
    "freight": "F.O.B.",
-   "use": ""
+   "use": "Farm/Ranch"
   },
   {
    "region": "Platte Valley",
@@ -253,7 +214,7 @@
    "sale": "Ask",
    "unit": "Per Ton",
    "low": 330.0,
-   "high": 330.0,
+   "high": 340.0,
    "avg": null,
    "freight": "F.O.B.",
    "use": ""
@@ -330,11 +291,37 @@
    "package": "Large Square 3x4",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 260.0,
-   "high": 260.0,
-   "avg": 260.0,
+   "low": 250.0,
+   "high": 250.0,
+   "avg": 250.0,
    "freight": "F.O.B.",
-   "use": "Feedlot"
+   "use": ""
+  },
+  {
+   "region": "West",
+   "hay": "Alfalfa",
+   "quality": "Good",
+   "package": "Large Square 3x4",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 280.0,
+   "high": 280.0,
+   "avg": 280.0,
+   "freight": "F.O.B.",
+   "use": "Farm/Ranch"
+  },
+  {
+   "region": "West",
+   "hay": "Millet",
+   "quality": "",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 200.0,
+   "high": 200.0,
+   "avg": 200.0,
+   "freight": "F.O.B.",
+   "use": ""
   },
   {
    "region": "West",
@@ -343,12 +330,12 @@
    "package": "Large Square 3x4",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 175.0,
-   "high": 220.0,
-   "avg": 197.5,
+   "low": 200.0,
+   "high": 210.0,
+   "avg": 205.0,
    "freight": "F.O.B.",
    "use": ""
   }
  ],
- "actualizado": "2026-12-03T00:14:48+00:00"
+ "actualizado": "2026-12-03T15:06:17+00:00"
 }

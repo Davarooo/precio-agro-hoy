@@ -3,11 +3,11 @@
  "path": "missouri",
  "slug": 2929,
  "report_title": "Missouri Direct Hay Report",
- "week_start": "2026-11-09",
- "week_end": "2026-11-13",
- "published": "2026-11-12",
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-04",
+ "published": "2026-12-03",
  "stale": false,
- "narrative": "Weather has become much more fall-like with leaves dropping and the first frost of the year occurring over the weekend. Temperatures have cooled but there has still been no significant moisture, especially in the driest areas of the state. As of the latest drought monitor over 20 percent of the state is in extreme to exceptional drought status. Hay feeding is occurring and this has resulted in moderate to good demand for hay even though supplies are still moderate. This a very early to begin the feeding season and several producers have concerns that as winter progress they may not have enough hay and it could likely become harder to obtain. Hay prices are steady to firm. The Missouri Department of Agriculture has a hay directory at https://apps.mda.mo.gov/haydirectory or visit the University of Missouri Extension feed stuff finder at https://feedstufffinder.org",
+ "narrative": "Much of the state received its first snow of the season over the Thanksgiving holiday. Short lived but some areas saw totals of 10 plus inches. Many producers are and have been feeding hay now especially in the southern half of the state. The extremely early start to the feeding season has many of them buying some hay, even though production was good prior to the drought adding an extra 45-60 days to a normal feeding season drastically increases feed needs. Northern MO is a much different story with conditions much closer to normal. Hay prices are steady to firm. Hay demand is good to very good depending on location. Supplies are moderate. The Missouri Department of Agriculture has a hay directory at https://apps.mda.mo.gov/haydirectory or visit the University of Missouri Extension feed stuff finder at https://feedstufffinder.org",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/2929",
  "summary": {
@@ -194,5 +194,5 @@
    "use": ""
   }
  ],
- "actualizado": "2026-12-03T00:14:46+00:00"
+ "actualizado": "2026-12-03T15:06:15+00:00"
 }

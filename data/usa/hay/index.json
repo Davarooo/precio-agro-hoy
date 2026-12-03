@@ -63,27 +63,27 @@
    "state": "Colorado",
    "path": "colorado",
    "slug": 2905,
-   "week_start": "2026-11-16",
-   "published": "2026-11-19",
+   "week_start": "2026-11-30",
+   "published": "2026-12-03",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
      "median": 300.0,
-     "low": 280.0,
+     "low": 300.0,
+     "high": 300.0,
+     "rows": 1
+    },
+    "grass_ton": {
+     "median": 160.0,
+     "low": 150.0,
      "high": 300.0,
      "rows": 3
     },
-    "grass_ton": {
-     "median": 275.0,
-     "low": 200.0,
-     "high": 350.0,
-     "rows": 2
-    },
     "small_bale": {
-     "median": 14.75,
+     "median": 15.0,
      "low": 7.0,
-     "high": 20.0,
-     "rows": 9
+     "high": 16.75,
+     "rows": 13
     },
     "round_bale": {
      "median": 292.5,
@@ -213,8 +213,8 @@
    "state": "Missouri",
    "path": "missouri",
    "slug": 2929,
-   "week_start": "2026-11-09",
-   "published": "2026-11-12",
+   "week_start": "2026-11-30",
+   "published": "2026-12-03",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
@@ -266,27 +266,27 @@
    "state": "Nebraska",
    "path": "nebraska",
    "slug": 2935,
-   "week_start": "2026-11-16",
-   "published": "2026-11-19",
+   "week_start": "2026-11-30",
+   "published": "2026-12-03",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
-     "median": 270.0,
-     "low": 150.0,
+     "median": 275.0,
+     "low": 180.0,
      "high": 420.0,
-     "rows": 11
+     "rows": 12
     },
     "grass_ton": {
-     "median": 156.0,
+     "median": 182.0,
      "low": 110.0,
-     "high": 220.0,
-     "rows": 4
+     "high": 210.0,
+     "rows": 5
     },
     "small_bale": {
      "median": 10.0,
      "low": 10.0,
-     "high": 12.5,
-     "rows": 3
+     "high": 10.0,
+     "rows": 2
     },
     "round_bale": {
      "median": 130.0,
@@ -562,5 +562,5 @@
    }
   }
  ],
- "actualizado": "2026-12-03T00:14:59+00:00"
+ "actualizado": "2026-12-03T15:06:28+00:00"
 }
