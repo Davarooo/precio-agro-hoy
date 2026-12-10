@@ -3,19 +3,19 @@
  "path": "wyoming",
  "slug": 3236,
  "report_title": "Wyoming Direct Hay Report",
- "week_start": "2026-11-23",
- "week_end": "2026-11-27",
- "published": "2026-11-25",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-11",
+ "published": "2026-12-10",
  "stale": false,
- "narrative": "Compared to the last report hay prices sold steady.  Demand was moderate to good.  Some producers are holding some hay to sell into the New Year for cash flow scenarios.  Some snow in different areas of the state with some saying it's the most snow they have had in the last two years.  Amazing, how 3 inches of snow or a little more can give hope more is on the way to help curtail the drought in the state.  The state leans on snow pack for there water needs for the up coming irrigation and drinking needs of livestock and humans alike. Several water basins have been very low the last couple of years and a good amount of snow is needed across the whole state, high and low elevation alike.  Hope all readers have a Happy Thanksgiving.  \n \n\nAlfalfa Quality Guidelines \nQuality       ADF           NDF        *RFV/RFQ       **TDN-100%      **TDN-90%        CP \nSupreme     <27          <34         >185                  >62                       >55.9              >22 \nPremium     27-29     34-36       170-185           60.5-62                54.5-55.9        20-22 \nGood            29-32     36-40       150-170           58-60                   52.5-54.5        18-20 \nFair               32-35    40-44        130-150           56-58                   50.5-52.5        16-18 \nUtility            >35         >44            <130               <56                        <50.5              <16 \n  *RFV calculated using the Wis/Minn formula. **TDN calculated using the Western formula. Quantitative factors are approximate, and many factors can affect feeding value. Values based on 100% dry matter (TDN showing both 100% & 90%). Guidelines are to be used with visual appearance and intent of sale (usage).\n\nGrass Hay guidelines\nQuality            Crude Protein Percent\nPremium             Over 13\nGood                    9-13\nFair                       5-9\nLow                     Under 5",
+ "narrative": "Compared to the last report hay prices sold steady.  Demand was moderate to good.  Some producers are holding some hay to sell into the New Year for cash flow scenarios.  Some snow in different areas of the state with some saying it's the most snow they have had in the last two years. The state leans on snow pack for their water needs for the upcoming irrigation and drinking needs of livestock and humans alike. Several water basins have been very low the last couple of years and a good amount of snow is needed across the whole state.\n \n\nAlfalfa Quality Guidelines \nQuality       ADF           NDF        *RFV/RFQ       **TDN-100%      **TDN-90%        CP \nSupreme     <27          <34         >185                  >62                       >55.9              >22 \nPremium     27-29     34-36       170-185           60.5-62                54.5-55.9        20-22 \nGood            29-32     36-40       150-170           58-60                   52.5-54.5        18-20 \nFair               32-35    40-44        130-150           56-58                   50.5-52.5        16-18 \nUtility            >35         >44            <130               <56                        <50.5              <16 \n  *RFV calculated using the Wis/Minn formula. **TDN calculated using the Western formula. Quantitative factors are approximate, and many factors can affect feeding value. Values based on 100% dry matter (TDN showing both 100% & 90%). Guidelines are to be used with visual appearance and intent of sale (usage).\n\nGrass Hay guidelines\nQuality            Crude Protein Percent\nPremium             Over 13\nGood                    9-13\nFair                       5-9\nLow                     Under 5",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/3236",
  "summary": {
   "alfalfa_ton": {
-   "median": 310.0,
-   "low": 245.0,
+   "median": 335.0,
+   "low": 260.0,
    "high": 460.0,
-   "rows": 11
+   "rows": 9
   },
   "grass_ton": null,
   "small_bale": null,
@@ -32,6 +32,19 @@
    "low": 460.0,
    "high": 460.0,
    "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Alfalfa",
+   "quality": "Supreme",
+   "package": "Large Square 4x4",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 340.0,
+   "high": 340.0,
+   "avg": 340.0,
    "freight": "F.O.B.",
    "use": ""
   },
@@ -58,19 +71,6 @@
    "low": 300.0,
    "high": 300.0,
    "avg": 300.0,
-   "freight": "F.O.B.",
-   "use": "Farm/Ranch"
-  },
-  {
-   "region": "East",
-   "hay": "Alfalfa",
-   "quality": "Good/Premium",
-   "package": "Large Square 3x4",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 330.0,
-   "high": 330.0,
-   "avg": 330.0,
    "freight": "F.O.B.",
    "use": "Farm/Ranch"
   },
@@ -104,51 +104,12 @@
    "region": "West",
    "hay": "Alfalfa",
    "quality": "Good/Premium",
-   "package": "Medium Square 3x3",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 155.0,
-   "high": 155.0,
-   "avg": 155.0,
-   "freight": "F.O.B.",
-   "use": ""
-  },
-  {
-   "region": "West",
-   "hay": "Alfalfa",
-   "quality": "Good/Premium",
-   "package": "Large Square 3x4",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 300.0,
-   "high": 300.0,
-   "avg": 300.0,
-   "freight": "F.O.B.",
-   "use": ""
-  },
-  {
-   "region": "West",
-   "hay": "Alfalfa",
-   "quality": "Good/Premium",
    "package": "Small Square",
    "sale": "Trade",
    "unit": "Per Ton",
    "low": 335.0,
-   "high": 350.0,
-   "avg": 342.5,
-   "freight": "F.O.B.",
-   "use": ""
-  },
-  {
-   "region": "West",
-   "hay": "Alfalfa /Rye Mix",
-   "quality": "Fair/Good",
-   "package": "Large Square 3x4",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 245.0,
-   "high": 245.0,
-   "avg": 245.0,
+   "high": 335.0,
+   "avg": 335.0,
    "freight": "F.O.B.",
    "use": ""
   },
@@ -177,20 +138,7 @@
    "avg": 310.0,
    "freight": "F.O.B.",
    "use": ""
-  },
-  {
-   "region": "West",
-   "hay": "Sainfoin Mix",
-   "quality": "Good/Premium",
-   "package": "Medium Square 3x3",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 175.0,
-   "high": 175.0,
-   "avg": 175.0,
-   "freight": "F.O.B.",
-   "use": ""
   }
  ],
- "actualizado": "2026-12-10T15:00:40+00:00"
+ "actualizado": "2026-12-10T18:11:04+00:00"
 }

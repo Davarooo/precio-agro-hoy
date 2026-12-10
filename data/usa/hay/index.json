@@ -546,15 +546,15 @@
    "state": "Wyoming",
    "path": "wyoming",
    "slug": 3236,
-   "week_start": "2026-11-23",
-   "published": "2026-11-25",
+   "week_start": "2026-12-07",
+   "published": "2026-12-10",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
-     "median": 310.0,
-     "low": 245.0,
+     "median": 335.0,
+     "low": 260.0,
      "high": 460.0,
-     "rows": 11
+     "rows": 9
     },
     "grass_ton": null,
     "small_bale": null,
@@ -562,5 +562,5 @@
    }
   }
  ],
- "actualizado": "2026-12-10T15:00:41+00:00"
+ "actualizado": "2026-12-10T18:11:05+00:00"
 }
