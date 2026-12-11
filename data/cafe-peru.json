@@ -2,14 +2,14 @@
  "producto": "cafe",
  "pais": "peru",
  "fecha": "2026-12-11",
- "actualizado": "2026-12-11T19:08:03+00:00",
+ "actualizado": "2026-12-11T19:26:58+00:00",
  "fuente": "Futuros de café arábica (contrato C) en la Bolsa de Nueva York (ICE) y tasa de cambio, vía CNBC",
  "contrato": "Coffee (Mar'27)",
  "usc_libra": 273.1,
- "tasa_pen": 3.4651,
+ "tasa_pen": 3.4602,
  "kg_quintal": 46.0,
- "precio_kilo": 20.86,
- "precio_quintal": 959.69,
+ "precio_kilo": 20.83,
+ "precio_quintal": 958.33,
  "variacion_usc_libra": -2.45,
  "variacion_pct": -0.89
 }

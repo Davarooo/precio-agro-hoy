@@ -2,218 +2,218 @@
   "producto": "cafe",
   "pais": "colombia",
   "moneda": "COP",
-  "fecha": "2026-12-10",
-  "actualizado": "2026-12-11T19:08:03+00:00",
+  "fecha": "2026-12-11",
+  "actualizado": "2026-12-11T19:26:57+00:00",
   "fuente": "Federación Nacional de Cafeteros de Colombia",
-  "bolsa_ny_usc_lb": 275.55,
+  "bolsa_ny_usc_lb": 273.1,
   "factor_referencia": 94,
-  "precio_carga": 2180000.0,
-  "precio_kilo": 17440.0,
+  "precio_carga": 2140000.0,
+  "precio_kilo": 17120.0,
   "pasilla_cop_kg": 12000.0,
   "factores": [
     {
       "factor": 88,
       "kg_excelso": 99.43,
       "kg_pasilla": 2.13,
-      "valor_excelso": 2223940.0,
+      "valor_excelso": 2181315.0,
       "valor_pasilla": 25560.0,
-      "total": 2249500.0
+      "total": 2206875.0
     },
     {
       "factor": 89,
       "kg_excelso": 98.31,
       "kg_pasilla": 4.2,
-      "valor_excelso": 2198975.0,
+      "valor_excelso": 2156725.0,
       "valor_pasilla": 50400.0,
-      "total": 2249375.0
+      "total": 2207125.0
     },
     {
       "factor": 90,
       "kg_excelso": 97.22,
       "kg_pasilla": 4.94,
-      "valor_excelso": 2174595.0,
+      "valor_excelso": 2132845.0,
       "valor_pasilla": 59280.0,
-      "total": 2233875.0
+      "total": 2192125.0
     },
     {
       "factor": 91,
       "kg_excelso": 96.15,
       "kg_pasilla": 5.55,
-      "valor_excelso": 2150650.0,
+      "valor_excelso": 2109275.0,
       "valor_pasilla": 66600.0,
-      "total": 2217250.0
+      "total": 2175875.0
     },
     {
       "factor": 92,
       "kg_excelso": 95.11,
       "kg_pasilla": 6.45,
-      "valor_excelso": 2127350.0,
+      "valor_excelso": 2086475.0,
       "valor_pasilla": 77400.0,
-      "total": 2204750.0
+      "total": 2163875.0
     },
     {
       "factor": 93,
       "kg_excelso": 94.09,
       "kg_pasilla": 7.19,
-      "valor_excelso": 2104470.0,
+      "valor_excelso": 2063970.0,
       "valor_pasilla": 86280.0,
-      "total": 2190750.0
+      "total": 2150250.0
     },
     {
       "factor": 94,
       "kg_excelso": 93.09,
       "kg_pasilla": 8.16,
-      "valor_excelso": 2082080.0,
+      "valor_excelso": 2042080.0,
       "valor_pasilla": 97920.0,
-      "total": 2180000.0
+      "total": 2140000.0
     },
     {
       "factor": 95,
       "kg_excelso": 92.11,
       "kg_pasilla": 8.93,
-      "valor_excelso": 2060215.0,
+      "valor_excelso": 2020590.0,
       "valor_pasilla": 107160.0,
-      "total": 2167375.0
+      "total": 2127750.0
     },
     {
       "factor": 96,
       "kg_excelso": 91.15,
       "kg_pasilla": 9.6,
-      "valor_excelso": 2038550.0,
+      "valor_excelso": 1999425.0,
       "valor_pasilla": 115200.0,
-      "total": 2153750.0
+      "total": 2114625.0
     },
     {
       "factor": 97,
       "kg_excelso": 90.21,
       "kg_pasilla": 10.52,
-      "valor_excelso": 2017635.0,
+      "valor_excelso": 1978760.0,
       "valor_pasilla": 126240.0,
-      "total": 2143875.0
+      "total": 2105000.0
     },
     {
       "factor": 98,
       "kg_excelso": 89.29,
       "kg_pasilla": 11.25,
-      "valor_excelso": 1997000.0,
+      "valor_excelso": 1958625.0,
       "valor_pasilla": 135000.0,
-      "total": 2132000.0
+      "total": 2093625.0
     },
     {
       "factor": 99,
       "kg_excelso": 88.38,
       "kg_pasilla": 12.16,
-      "valor_excelso": 1976830.0,
+      "valor_excelso": 1938830.0,
       "valor_pasilla": 145920.0,
-      "total": 2122750.0
+      "total": 2084750.0
     },
     {
       "factor": 100,
       "kg_excelso": 87.5,
       "kg_pasilla": 12.81,
-      "valor_excelso": 1957155.0,
+      "valor_excelso": 1919530.0,
       "valor_pasilla": 153720.0,
-      "total": 2110875.0
+      "total": 2073250.0
     }
   ],
   "ciudades": [
     {
       "ciudad": "Armenia",
-      "carga": 2180500.0,
-      "kilo": 17444.0,
-      "arroba": 218050.0
+      "carga": 2140500.0,
+      "kilo": 17124.0,
+      "arroba": 214050.0
     },
     {
       "ciudad": "Bogotá",
-      "carga": 2179250.0,
-      "kilo": 17434.0,
-      "arroba": 217925.0
+      "carga": 2139250.0,
+      "kilo": 17114.0,
+      "arroba": 213925.0
     },
     {
       "ciudad": "Bucaramanga",
-      "carga": 2178875.0,
-      "kilo": 17431.0,
-      "arroba": 217888.0
+      "carga": 2138875.0,
+      "kilo": 17111.0,
+      "arroba": 213888.0
     },
     {
       "ciudad": "Buga",
-      "carga": 2181250.0,
-      "kilo": 17450.0,
-      "arroba": 218125.0
+      "carga": 2141250.0,
+      "kilo": 17130.0,
+      "arroba": 214125.0
     },
     {
       "ciudad": "Chinchiná",
-      "carga": 2180375.0,
-      "kilo": 17443.0,
-      "arroba": 218038.0
+      "carga": 2140375.0,
+      "kilo": 17123.0,
+      "arroba": 214038.0
     },
     {
       "ciudad": "Cúcuta",
-      "carga": 2178375.0,
-      "kilo": 17427.0,
-      "arroba": 217838.0
+      "carga": 2138375.0,
+      "kilo": 17107.0,
+      "arroba": 213838.0
     },
     {
       "ciudad": "Ibagué",
-      "carga": 2179625.0,
-      "kilo": 17437.0,
-      "arroba": 217963.0
+      "carga": 2139625.0,
+      "kilo": 17117.0,
+      "arroba": 213963.0
     },
     {
       "ciudad": "Manizales",
-      "carga": 2180375.0,
-      "kilo": 17443.0,
-      "arroba": 218038.0
+      "carga": 2140375.0,
+      "kilo": 17123.0,
+      "arroba": 214038.0
     },
     {
       "ciudad": "Medellín",
-      "carga": 2179625.0,
-      "kilo": 17437.0,
-      "arroba": 217963.0
+      "carga": 2139625.0,
+      "kilo": 17117.0,
+      "arroba": 213963.0
     },
     {
       "ciudad": "Neiva",
-      "carga": 2178750.0,
-      "kilo": 17430.0,
-      "arroba": 217875.0
+      "carga": 2138750.0,
+      "kilo": 17110.0,
+      "arroba": 213875.0
     },
     {
       "ciudad": "Pamplona",
-      "carga": 2178500.0,
-      "kilo": 17428.0,
-      "arroba": 217850.0
+      "carga": 2138500.0,
+      "kilo": 17108.0,
+      "arroba": 213850.0
     },
     {
       "ciudad": "Pasto",
-      "carga": 2178500.0,
-      "kilo": 17428.0,
-      "arroba": 217850.0
+      "carga": 2138500.0,
+      "kilo": 17108.0,
+      "arroba": 213850.0
     },
     {
       "ciudad": "Pereira",
-      "carga": 2180375.0,
-      "kilo": 17443.0,
-      "arroba": 218038.0
+      "carga": 2140375.0,
+      "kilo": 17123.0,
+      "arroba": 214038.0
     },
     {
       "ciudad": "Popayán",
-      "carga": 2180625.0,
-      "kilo": 17445.0,
-      "arroba": 218063.0
+      "carga": 2140625.0,
+      "kilo": 17125.0,
+      "arroba": 214063.0
     },
     {
       "ciudad": "Santa Marta",
-      "carga": 2182125.0,
-      "kilo": 17457.0,
-      "arroba": 218213.0
+      "carga": 2142125.0,
+      "kilo": 17137.0,
+      "arroba": 214213.0
     },
     {
       "ciudad": "Valledupar",
-      "carga": 2179750.0,
-      "kilo": 17438.0,
-      "arroba": 217975.0
+      "carga": 2139750.0,
+      "kilo": 17118.0,
+      "arroba": 213975.0
     }
   ],
-  "variacion_carga": 17000.0,
-  "variacion_pct": 0.79
+  "variacion_carga": -40000.0,
+  "variacion_pct": -1.83
 }
