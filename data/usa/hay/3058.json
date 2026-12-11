@@ -3,19 +3,19 @@
  "path": "washington",
  "slug": 3058,
  "report_title": "Washington-Oregon (Columbia Basin) Direct Hay Report",
- "week_start": "2026-11-09",
- "week_end": "2026-11-13",
- "published": "2026-11-13",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-11",
+ "published": "2026-12-11",
  "stale": false,
- "narrative": "Compared to the last report, all grades of hay steady. Exporters and domestic buyers are active. Trade moderate to active with good demand. Most of the available supplies have been sold. Some Chinese export buyers are asking domestic exporters to test for chemical residues in hay before shipping. Exporters express issues with the port of Tacoma getting their hay on ships. Some exporters are under financial strain. The super El Nino effectively started this week.",
+ "narrative": "Compared to the last report, all grades of hay steady. Exporters and domestic buyers are active. Trade slow to moderate with good demand. Most of the available supplies have been sold. Exporters are actively looking for hay to buy to fill orders.",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/3058",
  "summary": {
   "alfalfa_ton": {
-   "median": 245.0,
-   "low": 200.0,
+   "median": 242.5,
+   "low": 180.0,
    "high": 350.0,
-   "rows": 11
+   "rows": 12
   },
   "grass_ton": {
    "median": 210.0,
@@ -78,6 +78,19 @@
    "avg": 245.0,
    "freight": "F.O.B.",
    "use": "Export"
+  },
+  {
+   "region": "",
+   "hay": "Alfalfa",
+   "quality": "Good/Premium",
+   "package": "Medium Square 3x3",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 180.0,
+   "high": 190.0,
+   "avg": 185.0,
+   "freight": "F.O.B.",
+   "use": "Retail"
   },
   {
    "region": "",
@@ -223,5 +236,5 @@
    "use": "Export"
   }
  ],
- "actualizado": "2026-12-11T15:01:56+00:00"
+ "actualizado": "2026-12-11T18:12:30+00:00"
 }

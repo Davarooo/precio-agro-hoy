@@ -300,23 +300,18 @@
    "state": "Nevada",
    "path": "nevada",
    "slug": 3926,
-   "week_start": "2026-11-09",
-   "published": "2026-11-20",
+   "week_start": "2026-12-07",
+   "published": "2026-12-11",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
-     "median": 255.0,
-     "low": 255.0,
-     "high": 255.0,
-     "rows": 1
+     "median": 242.5,
+     "low": 235.0,
+     "high": 250.0,
+     "rows": 2
     },
     "grass_ton": null,
-    "small_bale": {
-     "median": 20.0,
-     "low": 20.0,
-     "high": 20.0,
-     "rows": 1
-    },
+    "small_bale": null,
     "round_bale": null
    }
   },
@@ -464,33 +459,23 @@
    "state": "Texas",
    "path": "texas",
    "slug": 2707,
-   "week_start": "2026-11-09",
-   "published": "2026-11-13",
+   "week_start": "2026-12-07",
+   "published": "2026-12-11",
    "stale": false,
    "summary": {
-    "alfalfa_ton": {
-     "median": 362.5,
-     "low": 350.0,
-     "high": 375.0,
-     "rows": 2
-    },
-    "grass_ton": {
-     "median": 180.0,
-     "low": 180.0,
-     "high": 180.0,
-     "rows": 1
-    },
+    "alfalfa_ton": null,
+    "grass_ton": null,
     "small_bale": {
-     "median": 12.75,
+     "median": 14.0,
      "low": 9.0,
      "high": 27.0,
-     "rows": 14
+     "rows": 9
     },
     "round_bale": {
-     "median": 87.5,
-     "low": 50.0,
+     "median": 128.75,
+     "low": 115.0,
      "high": 140.0,
-     "rows": 9
+     "rows": 2
     }
    }
   },
@@ -522,15 +507,15 @@
    "state": "Washington",
    "path": "washington",
    "slug": 3058,
-   "week_start": "2026-11-09",
-   "published": "2026-11-13",
+   "week_start": "2026-12-07",
+   "published": "2026-12-11",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
-     "median": 245.0,
-     "low": 200.0,
+     "median": 242.5,
+     "low": 180.0,
      "high": 350.0,
-     "rows": 11
+     "rows": 12
     },
     "grass_ton": {
      "median": 210.0,
@@ -562,5 +547,5 @@
    }
   }
  ],
- "actualizado": "2026-12-11T15:01:58+00:00"
+ "actualizado": "2026-12-11T18:12:31+00:00"
 }
