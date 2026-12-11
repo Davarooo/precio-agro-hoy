@@ -97,28 +97,23 @@
    "state": "Idaho",
    "path": "idaho",
    "slug": 3056,
-   "week_start": "2026-11-09",
-   "published": "2026-11-20",
+   "week_start": "2026-12-07",
+   "published": "2026-12-11",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
-     "median": 245.0,
-     "low": 200.0,
+     "median": 250.0,
+     "low": 220.0,
      "high": 275.0,
-     "rows": 8
+     "rows": 5
     },
     "grass_ton": {
-     "median": 160.0,
-     "low": 160.0,
-     "high": 160.0,
-     "rows": 1
+     "median": 145.0,
+     "low": 90.0,
+     "high": 200.0,
+     "rows": 2
     },
-    "small_bale": {
-     "median": 12.0,
-     "low": 12.0,
-     "high": 12.0,
-     "rows": 1
-    },
+    "small_bale": null,
     "round_bale": null
    }
   },
@@ -348,15 +343,15 @@
    "state": "Oklahoma",
    "path": "oklahoma",
    "slug": 3095,
-   "week_start": "2026-11-23",
-   "published": "2026-11-25",
+   "week_start": "2026-12-07",
+   "published": "2026-12-11",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
-     "median": 210.0,
+     "median": 217.5,
      "low": 170.0,
-     "high": 240.0,
-     "rows": 5
+     "high": 250.0,
+     "rows": 6
     },
     "grass_ton": {
      "median": 150.0,
@@ -547,5 +542,5 @@
    }
   }
  ],
- "actualizado": "2026-12-11T18:12:31+00:00"
+ "actualizado": "2026-12-11T21:17:11+00:00"
 }

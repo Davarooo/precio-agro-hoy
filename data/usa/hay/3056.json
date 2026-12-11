@@ -3,32 +3,27 @@
  "path": "idaho",
  "slug": 3056,
  "report_title": "Idaho Direct Hay Report",
- "week_start": "2026-11-09",
- "week_end": "2026-11-13",
- "published": "2026-11-20",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-11",
+ "published": "2026-12-11",
  "stale": false,
- "narrative": "Demand for all types of hay in Idaho is moderate. Demand for straw is picking up but there aren't a lot of trades yet with buyers still shopping around. Movement has picked up a little this week in Idaho with mostly small loads being bought. prices for alfalfa are steady. Dairy's and feedlots are buying small loads at a time waiting for prices to come down before buying big lots, with diesel fuel prices reaching $6 a gallon, most producers cant afford to deliver hay at cheaper prices. \n\nAccording to the U.S. Drought Monitor Website, most of the big hay producing areas in Idaho are under extreme to exceptional drought. 66.40% of the state is in moderate drought or worse, 32.28% of the state is in severe drought or worse, 15.27% of the state is in extreme drought or worse, 4.45% of the state is in exceptional drought. \n\nGrass Hay guidelines\nQuality Crude Protein Percent\nPremium       Over 13\nGood              9-13\nFair                  5-9\nLow                Under 5\nAlfalfa Quality Guidelines\nQuality        ADF      NDF *RFV/RFQ **TDN-100% **TDN-90%      CP\nSupreme     <27      <34     >185            >62                  >55.9            >22\nPremium     27-29  34-36  170-185      60.5-62           54.5-55.9      20-22\nGood            29-32  36-40  150-170      58-60              52.5-54.5      18-20\nFair               32-35  40-44  130-150      56-58              50.5-52.5      16-18\nUtility           >35      >44      <130           <56                 <50.5              <16\n*RFV calculated using the Wis/Minn formula. **TDN calculated using the Western formula. Quantitative factors are approximate, and many\nfactors can affect feeding value. Values based on 100% dry matter (TDN showing both 100% & 90%). Guidelines are to be used with visual\nappearance and intent of sale (usage)",
+ "narrative": "***No report the week of December 20th due to the Christmas day holiday.***\n\nDemand for all types of hay in Idaho is moderate. Prices for alfalfa are steady. Dairy's and feedlots are buying small loads at a time waiting for prices to come down before buying big lots. Presses are going around making offers on hay but are getting turned down by most producers, with fuel prices still high their search radius has gotten smaller. Idaho has gotten some snow, producers are hoping hay and straw demand will grow because of it. \n\nGrass Hay guidelines\nQuality Crude Protein Percent\nPremium       Over 13\nGood              9-13\nFair                  5-9\nLow                Under 5\nAlfalfa Quality Guidelines\nQuality        ADF      NDF *RFV/RFQ **TDN-100% **TDN-90%      CP\nSupreme     <27      <34     >185            >62                  >55.9            >22\nPremium     27-29  34-36  170-185      60.5-62           54.5-55.9      20-22\nGood            29-32  36-40  150-170      58-60              52.5-54.5      18-20\nFair               32-35  40-44  130-150      56-58              50.5-52.5      16-18\nUtility           >35      >44      <130           <56                 <50.5              <16\n*RFV calculated using the Wis/Minn formula. **TDN calculated using the Western formula. Quantitative factors are approximate, and many\nfactors can affect feeding value. Values based on 100% dry matter (TDN showing both 100% & 90%). Guidelines are to be used with visual\nappearance and intent of sale (usage)",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/3056",
  "summary": {
   "alfalfa_ton": {
-   "median": 245.0,
-   "low": 200.0,
+   "median": 250.0,
+   "low": 220.0,
    "high": 275.0,
-   "rows": 8
+   "rows": 5
   },
   "grass_ton": {
-   "median": 160.0,
-   "low": 160.0,
-   "high": 160.0,
-   "rows": 1
+   "median": 145.0,
+   "low": 90.0,
+   "high": 200.0,
+   "rows": 2
   },
-  "small_bale": {
-   "median": 12.0,
-   "low": 12.0,
-   "high": 12.0,
-   "rows": 1
-  },
+  "small_bale": null,
   "round_bale": null
  },
  "rows": [
@@ -39,9 +34,9 @@
    "package": "Large Square 3x4",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 240.0,
-   "high": 240.0,
-   "avg": 240.0,
+   "low": 235.0,
+   "high": 235.0,
+   "avg": 235.0,
    "freight": "F.O.B.",
    "use": ""
   },
@@ -59,9 +54,9 @@
    "use": "Farm/Ranch"
   },
   {
-   "region": "Southeast",
-   "hay": "Alfalfa",
-   "quality": "Good",
+   "region": "South",
+   "hay": "Barley",
+   "quality": "Premium",
    "package": "Large Square 3x4",
    "sale": "Trade",
    "unit": "Per Ton",
@@ -69,33 +64,7 @@
    "high": 200.0,
    "avg": 200.0,
    "freight": "F.O.B.",
-   "use": "Farm/Ranch"
-  },
-  {
-   "region": "Southeast",
-   "hay": "Alfalfa",
-   "quality": "Premium",
-   "package": "Large Square 3x4",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 250.0,
-   "high": 250.0,
-   "avg": 250.0,
-   "freight": "F.O.B.",
-   "use": "Farm/Ranch"
-  },
-  {
-   "region": "Southeast",
-   "hay": "Alfalfa",
-   "quality": "Premium",
-   "package": "Large Square 3x4",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 240.0,
-   "high": 240.0,
-   "avg": 240.0,
-   "freight": "F.O.B.",
-   "use": "Stables"
+   "use": ""
   },
   {
    "region": "Southeast",
@@ -113,15 +82,15 @@
   {
    "region": "Southeast",
    "hay": "Alfalfa",
-   "quality": "Supreme",
-   "package": "Small Square Bundled",
+   "quality": "Premium",
+   "package": "Large Square 3x4",
    "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 12.0,
-   "high": 12.0,
-   "avg": 12.0,
+   "unit": "Per Ton",
+   "low": 250.0,
+   "high": 250.0,
+   "avg": 250.0,
    "freight": "F.O.B.",
-   "use": "Stables"
+   "use": "Farm/Ranch"
   },
   {
    "region": "Southeast",
@@ -138,43 +107,17 @@
   },
   {
    "region": "Southeast",
-   "hay": "Mixed Grass",
-   "quality": "Good",
-   "package": "Large Round",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 160.0,
-   "high": 160.0,
-   "avg": 160.0,
-   "freight": "F.O.B.",
-   "use": "Farm/Ranch"
-  },
-  {
-   "region": "West",
-   "hay": "Alfalfa",
-   "quality": "Supreme",
-   "package": "Large Square 3x4",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 250.0,
-   "high": 250.0,
-   "avg": 250.0,
-   "freight": "F.O.B.",
-   "use": "Dairy"
-  },
-  {
-   "region": "Southeast",
    "hay": "Wheat",
    "quality": "",
    "package": "Large Square",
    "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 45.0,
-   "high": 45.0,
-   "avg": 45.0,
+   "unit": "Per Ton",
+   "low": 90.0,
+   "high": 90.0,
+   "avg": 90.0,
    "freight": "F.O.B.",
    "use": ""
   }
  ],
- "actualizado": "2026-12-11T18:12:17+00:00"
+ "actualizado": "2026-12-11T21:16:54+00:00"
 }
