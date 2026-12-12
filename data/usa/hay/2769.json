@@ -3,21 +3,26 @@
  "path": "montana",
  "slug": 2769,
  "report_title": "Montana Direct Hay Report",
- "week_start": "2026-11-23",
- "week_end": "2026-11-27",
- "published": "2026-11-25",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-11",
+ "published": "2026-12-11",
  "stale": false,
- "narrative": "Compared to last report(11-13-26): Hay sold generally steady. Demand for hay is mostly moderate. Supplies are mostly moderate. Hay sale have slowed drastically as warm weather and fall regrowth continue to keep cattle out on pastures and range. Many remain out on pasture and range despite some fall snow. Fall regrowth and warm weather coupled with early hay purchases have curbed hay demand over the last few weeks. Many cattlemen report that they still haven't had to feed any hay. Hay in the northern half of the state remains a discount to southern hay as sellers compete with hay coming out of Canada and across highway 2 from North Dakota. Fuel prices have started to retreat allowing delivered prices to ease slightly. Canadian hay continues to be delivered into Montana as excess hay supplies continue to be seen north of the border. Montana hay movement has been very slow this session with many producers busy moving hay already sold this summer and earlier in the fall. According to the drought monitor 24.59% the state is in Moderate drought or worse, up 5.43% from 2 weeks ago. 7.52% of the state is in an Severe drought or worse, down 1.57% from 2 weeks ago. 2.76% of the state is in Extreme drought or worse, down 0.41% from 2 weeks ago. 0% of the state is in Expectational drought, unchanged from 2 weeks ago. Notably, 35.81% of the state is abnormally dry, down 2.28% from 2 weeks ago.",
+ "narrative": "Compared to last report(11-27-26): Hay sold generally steady. Demand for hay is mostly moderate to good. Demand has increased in the southern portions of the state as ranchers look to purchase hay in this tax year. Supplies have also tightened as ranchers have been active in purchasing hay over the last few weeks. Supplies are mostly light to moderate depending on location. Lighter supplies are available in the southern portions of the state, while northern supplies remain moderate. Hay sales have picked up drastically over the past few weeks. A warm mostly open fall has allowed producers to graze down much of their pastures. While many cows remain out on pasture and range, ranchers will soon be forced to feed hay as most cows have eaten down much of this falls regrowth. Hay continues to be come out of Canada, mostly at 260.00-280.00 delivered. This has forced northern producers to remain competitive with Canadian hay. Northern hay remains a discount to the rest of the state. Fuel prices continue to retreat allowing delivered prices to ease slightly. Many southern buyers continue to purchased hay for 275.00-300.00 delivered depending on distance and quantity. According to the drought monitor 23.33% the state is in Moderate drought or worse, down 1.26% from 2 weeks ago. 7.97% of the state is in an Severe drought or worse, up 0.45% from 2 weeks ago. 2.28% of the state is in Extreme drought or worse, down 0.48% from 2 weeks ago. 0% of the state is in Expectational drought, unchanged from 2 weeks ago. Notably, 32.39% of the state is abnormally dry, down 3.42% from 2 weeks ago.",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/2769",
  "summary": {
   "alfalfa_ton": {
-   "median": 230.0,
-   "low": 230.0,
-   "high": 230.0,
-   "rows": 1
+   "median": 225.0,
+   "low": 150.0,
+   "high": 250.0,
+   "rows": 4
   },
-  "grass_ton": null,
+  "grass_ton": {
+   "median": 190.0,
+   "low": 180.0,
+   "high": 200.0,
+   "rows": 2
+  },
   "small_bale": null,
   "round_bale": null
  },
@@ -25,16 +30,81 @@
   {
    "region": "",
    "hay": "Alfalfa",
-   "quality": "Fair",
+   "quality": "Good",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 225.0,
+   "high": 250.0,
+   "avg": 229.17,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "",
+   "hay": "Alfalfa",
+   "quality": "Good",
    "package": "Large Square 3x4",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 230.0,
-   "high": 230.0,
-   "avg": 230.0,
+   "low": 225.0,
+   "high": 225.0,
+   "avg": 225.0,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "",
+   "hay": "Alfalfa/Grass Mix",
+   "quality": "Good",
+   "package": "Large Square 3x4",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 225.0,
+   "high": 225.0,
+   "avg": 225.0,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "",
+   "hay": "Barley",
+   "quality": "",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 200.0,
+   "high": 200.0,
+   "avg": 200.0,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "",
+   "hay": "Grass",
+   "quality": "Utility",
+   "package": "Large Square 3x4",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 180.0,
+   "high": 180.0,
+   "avg": 180.0,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "North",
+   "hay": "Alfalfa/Grass Mix",
+   "quality": "Fair",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 150.0,
+   "high": 160.0,
+   "avg": 153.0,
    "freight": "F.O.B.",
    "use": ""
   }
  ],
- "actualizado": "2026-12-11T21:16:59+00:00"
+ "actualizado": "2026-12-12T18:15:23+00:00"
 }
