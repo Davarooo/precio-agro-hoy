@@ -3,48 +3,35 @@
  "path": "arizona",
  "slug": 3784,
  "report_title": "Arizona Direct Hay Report",
- "week_start": "2026-11-16",
- "week_end": "2026-11-20",
- "published": "2026-11-16",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-11",
+ "published": "2026-12-14",
  "stale": false,
  "narrative": "Compared to the last hay report, the market sold firm.",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/3784",
  "summary": {
   "alfalfa_ton": {
-   "median": 325.0,
-   "low": 325.0,
-   "high": 325.0,
-   "rows": 1
+   "median": 290.0,
+   "low": 210.0,
+   "high": 340.0,
+   "rows": 7
   },
   "grass_ton": {
-   "median": 360.0,
-   "low": 360.0,
+   "median": 327.5,
+   "low": 295.0,
    "high": 360.0,
-   "rows": 1
+   "rows": 2
   },
   "small_bale": {
-   "median": 15.5,
-   "low": 10.5,
+   "median": 17.0,
+   "low": 7.5,
    "high": 24.5,
-   "rows": 16
+   "rows": 17
   },
   "round_bale": null
  },
  "rows": [
-  {
-   "region": "",
-   "hay": "Alfalfa",
-   "quality": "Fair",
-   "package": "Small Square 3 Tie",
-   "sale": "Ask",
-   "unit": "Per Bale",
-   "low": 11.0,
-   "high": 11.0,
-   "avg": null,
-   "freight": "F.O.B.",
-   "use": "Retail"
-  },
   {
    "region": "",
    "hay": "Alfalfa",
@@ -65,8 +52,8 @@
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 13.5,
-   "high": 13.5,
+   "low": 13.0,
+   "high": 13.0,
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
@@ -78,8 +65,8 @@
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 13.5,
-   "high": 13.5,
+   "low": 16.5,
+   "high": 16.5,
    "avg": null,
    "freight": "F.O.B.",
    "use": ""
@@ -104,35 +91,9 @@
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 14.0,
-   "high": 14.0,
+   "low": 15.0,
+   "high": 15.0,
    "avg": null,
-   "freight": "F.O.B.",
-   "use": "Retail"
-  },
-  {
-   "region": "",
-   "hay": "Alfalfa",
-   "quality": "Premium",
-   "package": "Small Square 3 Tie",
-   "sale": "Ask",
-   "unit": "Per Bale",
-   "low": 15.5,
-   "high": 15.5,
-   "avg": null,
-   "freight": "F.O.B.",
-   "use": "Retail"
-  },
-  {
-   "region": "",
-   "hay": "Alfalfa",
-   "quality": "Premium",
-   "package": "Small Square 3 Tie",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 14.0,
-   "high": 14.0,
-   "avg": 14.0,
    "freight": "F.O.B.",
    "use": "Retail"
   },
@@ -156,11 +117,11 @@
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 15.5,
-   "high": 15.5,
+   "low": 18.0,
+   "high": 18.0,
    "avg": null,
    "freight": "F.O.B.",
-   "use": ""
+   "use": "Retail"
   },
   {
    "region": "",
@@ -173,7 +134,7 @@
    "high": 18.5,
    "avg": null,
    "freight": "F.O.B.",
-   "use": "Retail"
+   "use": ""
   },
   {
    "region": "",
@@ -195,11 +156,11 @@
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 17.5,
-   "high": 17.5,
+   "low": 19.5,
+   "high": 19.5,
    "avg": null,
    "freight": "F.O.B.",
-   "use": ""
+   "use": "Farm/Ranch"
   },
   {
    "region": "",
@@ -208,11 +169,37 @@
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 20.0,
-   "high": 20.0,
+   "low": 20.5,
+   "high": 20.5,
    "avg": null,
    "freight": "F.O.B.",
-   "use": "Farm/Ranch"
+   "use": ""
+  },
+  {
+   "region": "",
+   "hay": "Bermuda Grass",
+   "quality": "Fair/Good",
+   "package": "Small Square 3 Tie",
+   "sale": "Ask",
+   "unit": "Per Bale",
+   "low": 10.0,
+   "high": 10.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": "Retail"
+  },
+  {
+   "region": "",
+   "hay": "Bermuda Grass",
+   "quality": "Good/Premium",
+   "package": "Small Square",
+   "sale": "Ask",
+   "unit": "Per Bale",
+   "low": 17.5,
+   "high": 17.5,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": "Retail"
   },
   {
    "region": "",
@@ -234,8 +221,8 @@
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 19.5,
-   "high": 19.5,
+   "low": 20.5,
+   "high": 21.5,
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
@@ -256,12 +243,12 @@
   {
    "region": "",
    "hay": "Mixed Grass",
-   "quality": "Good/Premium",
+   "quality": "Fair/Good",
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 13.5,
-   "high": 13.5,
+   "low": 10.0,
+   "high": 10.0,
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
@@ -273,8 +260,21 @@
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 15.5,
-   "high": 15.5,
+   "low": 16.5,
+   "high": 16.5,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": "Retail"
+  },
+  {
+   "region": "",
+   "hay": "Teff",
+   "quality": "Premium",
+   "package": "Small Square 3 Tie",
+   "sale": "Ask",
+   "unit": "Per Bale",
+   "low": 21.5,
+   "high": 21.5,
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
@@ -293,17 +293,108 @@
    "use": ""
   },
   {
-   "region": "",
-   "hay": "Teff",
+   "region": "Central",
+   "hay": "Alfalfa",
+   "quality": "Good/Premium",
+   "package": "Large Square 4x4",
+   "sale": "Ask",
+   "unit": "Per Ton",
+   "low": 250.0,
+   "high": 250.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Alfalfa",
+   "quality": "Good/Premium",
+   "package": "Small Square 3 Tie",
+   "sale": "Ask",
+   "unit": "Per Ton",
+   "low": 290.0,
+   "high": 290.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Alfalfa",
+   "quality": "Premium",
+   "package": "Small Square 3 Tie",
+   "sale": "Ask",
+   "unit": "Per Ton",
+   "low": 300.0,
+   "high": 300.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Alfalfa",
+   "quality": "Premium/Supreme",
+   "package": "Small Square 3 Tie",
+   "sale": "Ask",
+   "unit": "Per Ton",
+   "low": 340.0,
+   "high": 340.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Alfalfa/Grass Mix",
+   "quality": "Good",
+   "package": "Small Square 3 Tie",
+   "sale": "Ask",
+   "unit": "Per Ton",
+   "low": 220.0,
+   "high": 220.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Alfalfa/Grass Mix",
+   "quality": "Good/Premium",
+   "package": "Large Square 4x4",
+   "sale": "Ask",
+   "unit": "Per Ton",
+   "low": 210.0,
+   "high": 210.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Bermuda Grass",
    "quality": "Premium",
    "package": "Small Square 3 Tie",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 24.5,
-   "high": 24.5,
+   "low": 17.0,
+   "high": 17.0,
    "avg": null,
    "freight": "F.O.B.",
-   "use": "Retail"
+   "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Peanut",
+   "quality": "Premium",
+   "package": "Small Square 3 Tie",
+   "sale": "Ask",
+   "unit": "Per Ton",
+   "low": 295.0,
+   "high": 295.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
   },
   {
    "region": "",
@@ -317,7 +408,20 @@
    "avg": null,
    "freight": "F.O.B.",
    "use": ""
+  },
+  {
+   "region": "Central",
+   "hay": "Wheat",
+   "quality": "",
+   "package": "Small Square",
+   "sale": "Ask",
+   "unit": "Per Bale",
+   "low": 7.5,
+   "high": 7.5,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": ""
   }
  ],
- "actualizado": "2026-12-14T12:15:14+00:00"
+ "actualizado": "2026-12-14T15:01:01+00:00"
 }

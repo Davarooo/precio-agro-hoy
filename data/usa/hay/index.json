@@ -5,27 +5,27 @@
    "state": "Arizona",
    "path": "arizona",
    "slug": 3784,
-   "week_start": "2026-11-16",
-   "published": "2026-11-16",
+   "week_start": "2026-12-07",
+   "published": "2026-12-14",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
-     "median": 325.0,
-     "low": 325.0,
-     "high": 325.0,
-     "rows": 1
+     "median": 290.0,
+     "low": 210.0,
+     "high": 340.0,
+     "rows": 7
     },
     "grass_ton": {
-     "median": 360.0,
-     "low": 360.0,
+     "median": 327.5,
+     "low": 295.0,
      "high": 360.0,
-     "rows": 1
+     "rows": 2
     },
     "small_bale": {
-     "median": 15.5,
-     "low": 10.5,
+     "median": 17.0,
+     "low": 7.5,
      "high": 24.5,
-     "rows": 16
+     "rows": 17
     },
     "round_bale": null
    }
@@ -547,5 +547,5 @@
    }
   }
  ],
- "actualizado": "2026-12-14T12:15:28+00:00"
+ "actualizado": "2026-12-14T15:01:20+00:00"
 }
