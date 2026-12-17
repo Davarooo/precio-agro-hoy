@@ -3,38 +3,33 @@
  "path": "nebraska",
  "slug": 2935,
  "report_title": "Nebraska Direct Hay Report",
- "week_start": "2026-11-30",
- "week_end": "2026-12-04",
- "published": "2026-12-03",
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-18",
+ "published": "2026-12-17",
  "stale": false,
- "narrative": "Compared to last report all reported forages sold steady.   Demand was moderate to good. Best demand is from out-of-state buyers with hay going into Wyoming or other drought locations. How much hay will be carried over into the New Year was a huge topic on the calls this week.  Hay marketing has taken place every month through this year's production so it has been rather hard to gauge what will be left come spring. Several thousand bales of cornstalks have been made this fall across the state that will help take some pressure off the regular hay market especially for hay going to feedlots. Sleeper cards in the marketplace will be winter snow, when the state receives it. Grazing could get covered up and additional feed will be needed for all livestock. At that time, should be able to know what is left around for available hay, time will tell.",
+ "narrative": "Compared the last report bales of alfalfa and grass hay sold steady. Dehy alfalfa pellets steady, Sun-cured alfalfa pellets 10.00 higher in the east and steady in all other locations. Ground and delivered hay sold steady. Cornstalk bales steady. Demand and buyer inquire moderate in the east and central with good demand in the west and into Wyoming. Open fall has helped the hay market not shoot upward in some areas of the state. Thousands of bales of cornstalks have been made and took some pressure off the alfalfa and grass hay markets.  Some concern on what will be available for purchase in the spring market. This year hay was traded every month throughout the year. Typically, during the summer production month, hay sales are stagnate. Not this year.  Quite a lot of hay has also been shipped into the state for different hay needs. Non typical for this state. Drought and the large amounts of spring fires help drive up the demand locally and to the neighboring states of Colorado and Wyoming. Snow is needed in the mountains and other areas for spring run off for irrigation needs in Wyoming and some of those rivers feed irrigation needs in Nebraska.",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/2935",
  "summary": {
   "alfalfa_ton": {
-   "median": 275.0,
-   "low": 180.0,
+   "median": 278.13,
+   "low": 160.0,
    "high": 420.0,
-   "rows": 12
+   "rows": 11
   },
   "grass_ton": {
    "median": 182.0,
-   "low": 110.0,
+   "low": 70.0,
    "high": 210.0,
-   "rows": 5
+   "rows": 9
   },
   "small_bale": {
    "median": 10.0,
    "low": 10.0,
    "high": 10.0,
-   "rows": 2
-  },
-  "round_bale": {
-   "median": 130.0,
-   "low": 130.0,
-   "high": 130.0,
    "rows": 1
-  }
+  },
+  "round_bale": null
  },
  "rows": [
   {
@@ -57,9 +52,9 @@
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 185.0,
+   "low": 180.0,
    "high": 190.0,
-   "avg": 186.43,
+   "avg": 187.66,
    "freight": "F.O.B.",
    "use": ""
   },
@@ -70,11 +65,24 @@
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 70.0,
-   "high": 95.0,
-   "avg": 84.23,
+   "low": 80.0,
+   "high": 90.0,
+   "avg": 86.67,
    "freight": "F.O.B.",
    "use": "Feedlot"
+  },
+  {
+   "region": "Central",
+   "hay": "Grass",
+   "quality": "Good",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 185.0,
+   "high": 185.0,
+   "avg": 185.0,
+   "freight": "F.O.B.",
+   "use": ""
   },
   {
    "region": "Central",
@@ -135,8 +143,8 @@
    "package": "Pellets 17% Suncured",
    "sale": "Ask",
    "unit": "Per Ton",
-   "low": 350.0,
-   "high": 350.0,
+   "low": 360.0,
+   "high": 360.0,
    "avg": null,
    "freight": "F.O.B.",
    "use": ""
@@ -144,46 +152,20 @@
   {
    "region": "East",
    "hay": "Alfalfa",
-   "quality": "Good",
+   "quality": "Fair",
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 180.0,
-   "high": 180.0,
-   "avg": 180.0,
-   "freight": "F.O.B.",
-   "use": ""
-  },
-  {
-   "region": "East",
-   "hay": "Brome Grass",
-   "quality": "Good",
-   "package": "Large Round",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 130.0,
-   "high": 130.0,
-   "avg": 130.0,
-   "freight": "F.O.B.",
-   "use": ""
-  },
-  {
-   "region": "East",
-   "hay": "Brome Grass",
-   "quality": "Good/Premium",
-   "package": "Small Square",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 10.0,
-   "high": 10.0,
-   "avg": 10.0,
+   "low": 160.0,
+   "high": 160.0,
+   "avg": 160.0,
    "freight": "F.O.B.",
    "use": ""
   },
   {
    "region": "East",
    "hay": "Grass",
-   "quality": "Good",
+   "quality": "Fair",
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
@@ -191,7 +173,7 @@
    "high": 170.0,
    "avg": 170.0,
    "freight": "F.O.B.",
-   "use": "Farm/Ranch"
+   "use": ""
   },
   {
    "region": "Platte Valley",
@@ -240,8 +222,21 @@
    "sale": "Trade",
    "unit": "Per Ton",
    "low": 200.0,
-   "high": 200.0,
-   "avg": 200.0,
+   "high": 210.0,
+   "avg": 205.0,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Platte Valley",
+   "hay": "Cane",
+   "quality": "",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 100.0,
+   "high": 100.0,
+   "avg": 100.0,
    "freight": "F.O.B.",
    "use": ""
   },
@@ -265,11 +260,37 @@
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 80.0,
-   "high": 80.0,
-   "avg": 80.0,
+   "low": 85.0,
+   "high": 85.0,
+   "avg": 85.0,
    "freight": "F.O.B.",
-   "use": "Feedlot"
+   "use": ""
+  },
+  {
+   "region": "Platte Valley",
+   "hay": "Grass",
+   "quality": "Good/Premium",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 200.0,
+   "high": 200.0,
+   "avg": 200.0,
+   "freight": "F.O.B.",
+   "use": ""
+  },
+  {
+   "region": "Platte Valley",
+   "hay": "Rye Grass",
+   "quality": "",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 70.0,
+   "high": 70.0,
+   "avg": 70.0,
+   "freight": "F.O.B.",
+   "use": ""
   },
   {
    "region": "West",
@@ -292,23 +313,10 @@
    "sale": "Trade",
    "unit": "Per Ton",
    "low": 250.0,
-   "high": 250.0,
-   "avg": 250.0,
+   "high": 280.0,
+   "avg": 278.13,
    "freight": "F.O.B.",
    "use": ""
-  },
-  {
-   "region": "West",
-   "hay": "Alfalfa",
-   "quality": "Good",
-   "package": "Large Square 3x4",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 280.0,
-   "high": 280.0,
-   "avg": 280.0,
-   "freight": "F.O.B.",
-   "use": "Farm/Ranch"
   },
   {
    "region": "West",
@@ -332,10 +340,10 @@
    "unit": "Per Ton",
    "low": 200.0,
    "high": 210.0,
-   "avg": 205.0,
+   "avg": 206.67,
    "freight": "F.O.B.",
    "use": ""
   }
  ],
- "actualizado": "2026-12-17T00:16:16+00:00"
+ "actualizado": "2026-12-17T15:03:11+00:00"
 }
