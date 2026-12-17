@@ -63,8 +63,8 @@
    "state": "Colorado",
    "path": "colorado",
    "slug": 2905,
-   "week_start": "2026-11-30",
-   "published": "2026-12-03",
+   "week_start": "2026-12-14",
+   "published": "2026-12-17",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
@@ -74,22 +74,22 @@
      "rows": 1
     },
     "grass_ton": {
-     "median": 160.0,
-     "low": 150.0,
-     "high": 300.0,
-     "rows": 3
+     "median": 152.8,
+     "low": 125.0,
+     "high": 184.0,
+     "rows": 2
     },
     "small_bale": {
      "median": 15.0,
      "low": 7.0,
-     "high": 16.75,
-     "rows": 13
+     "high": 16.0,
+     "rows": 6
     },
     "round_bale": {
-     "median": 292.5,
+     "median": 321.25,
      "low": 235.0,
      "high": 350.0,
-     "rows": 5
+     "rows": 4
     }
    }
   },
@@ -542,5 +542,5 @@
    }
   }
  ],
- "actualizado": "2026-12-17T15:03:23+00:00"
+ "actualizado": "2026-12-17T18:10:17+00:00"
 }

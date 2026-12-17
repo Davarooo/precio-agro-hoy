@@ -3,11 +3,11 @@
  "path": "colorado",
  "slug": 2905,
  "report_title": "Colorado Direct Hay Report",
- "week_start": "2026-11-30",
- "week_end": "2026-12-04",
- "published": "2026-12-03",
+ "week_start": "2026-12-14",
+ "week_end": "2026-12-18",
+ "published": "2026-12-17",
  "stale": false,
- "narrative": "Compared to last report: Trade activity Light. Demand Good to Very Good all markets of hay.  Prices on all classes of hay remained unchanged this period.  Per AAA Fuel Prices website, the diesel fuel current average price across the state is $5.2262/gallon today, down 27 cents from last week, down $1.12 from last month, and up $1.76 from a year ago.  According to the U.S. Drought Monitor's High Plains Summary for December 1, 2026, on this week's map, no widespread changes were made in the region. During the past week, light precipitation was observed across portions of the central Plains, with accumulations generally ranging from 0.25 to 1.5 inches and the greatest totals across central and eastern Nebraska. In terms of temperatures for the week, above-normal conditions prevailed across much of the region, with departures generally ranging from 3 to 10+ °F and higher positive anomalies across the Dakotas.  For Drought Classifications, 11.10% of the state falls in Extreme-Exceptional drought (D3-D4) categories, and 88.90% of the state falls into the Abnormally Dry-Severe Drought (D0-D2) categories.  The next available report will be Thursday, December 17, 2026.",
+ "narrative": "Compared to last report: Trade activity Light. Demand Good to Very Good all markets of hay.  Prices on all classes of hay remained unchanged this period.  Per AAA Fuel Prices website, the diesel fuel current average price across the state is $4.5544/gallon today, down 34 cents from last week, down $1.38 from last month, and up $1.38 from a year ago.  According to the U.S. Drought Monitor's High Plains Summary for December 15, 2026, near- to below-normal temperatures were seen across portions of Colorado and southern Wyoming. The continued warmth followed an exceptionally warm meteorological autumn (September through November), with all six High Plains states experiencing one of their two warmest falls in the 132-year record (NOAA NCEI). Precipitation was near- to below-normal across the region, with much of the central and eastern High Plains receiving less than 25% of normal weekly precipitation. Localized areas of above-normal precipitation occurred across portions of the Colorado and Wyoming Rockies.  Drought conditions remained largely unchanged this week, with minor expansions of abnormal dryness (D0) in the Dakotas. Longer-term precipitation deficits continued to linger across areas of drought in eastern Wyoming, eastern Colorado and portions of the western Plains. Despite recent dryness and persistent warmth, above-average autumn precipitation helped maintain generally favorable moisture conditions across much of the central and northern Plains (NOAA NCEI).  For Drought Classifications, 8.77% of the state falls in Extreme-Exceptional drought (D3-D4) categories, and 91.23% of the state falls into the Abnormally Dry-Severe Drought (D0-D2) categories.  The next available report will be Thursday, January 14, 2027.",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/2905",
  "summary": {
@@ -18,38 +18,25 @@
    "rows": 1
   },
   "grass_ton": {
-   "median": 160.0,
-   "low": 150.0,
-   "high": 300.0,
-   "rows": 3
+   "median": 152.8,
+   "low": 125.0,
+   "high": 184.0,
+   "rows": 2
   },
   "small_bale": {
    "median": 15.0,
    "low": 7.0,
-   "high": 16.75,
-   "rows": 13
+   "high": 16.0,
+   "rows": 6
   },
   "round_bale": {
-   "median": 292.5,
+   "median": 321.25,
    "low": 235.0,
    "high": 350.0,
-   "rows": 5
+   "rows": 4
   }
  },
  "rows": [
-  {
-   "region": "Mountains and Northwest CO",
-   "hay": "Grass",
-   "quality": "Fair",
-   "package": "Medium Square 3x3",
-   "sale": "Trade",
-   "unit": "Per Ton",
-   "low": 300.0,
-   "high": 300.0,
-   "avg": 300.0,
-   "freight": "F.O.B.",
-   "use": "Farm/Ranch"
-  },
   {
    "region": "Northeast",
    "hay": "Alfalfa",
@@ -144,45 +131,6 @@
   {
    "region": "Northeast",
    "hay": "Alfalfa",
-   "quality": "Premium",
-   "package": "Medium Square 3x3",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 170.0,
-   "high": 170.0,
-   "avg": 170.0,
-   "freight": "F.O.B.",
-   "use": "Stables"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Alfalfa",
-   "quality": "Premium",
-   "package": "Small Square",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 14.5,
-   "high": 14.5,
-   "avg": 14.5,
-   "freight": "F.O.B.",
-   "use": "Stables"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Alfalfa",
-   "quality": "Premium",
-   "package": "Small Square",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 14.75,
-   "high": 14.75,
-   "avg": 14.75,
-   "freight": "F.O.B.",
-   "use": "Stables"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Alfalfa",
    "quality": "Premium/Supreme",
    "package": "Large Round",
    "sale": "Ask",
@@ -235,19 +183,6 @@
   {
    "region": "Northeast",
    "hay": "Alfalfa/Grass Mix",
-   "quality": "Good",
-   "package": "Small Square",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 14.0,
-   "high": 14.0,
-   "avg": 14.0,
-   "freight": "F.O.B.",
-   "use": "Stables"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Alfalfa/Grass Mix",
    "quality": "Premium",
    "package": "Large Square 3x4",
    "sale": "Ask",
@@ -257,32 +192,6 @@
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Alfalfa/Grass Mix",
-   "quality": "Premium",
-   "package": "Medium Square 3x3",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 185.0,
-   "high": 185.0,
-   "avg": 185.0,
-   "freight": "F.O.B.",
-   "use": "Stables"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Alfalfa/Grass Mix",
-   "quality": "Premium",
-   "package": "Small Square",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 16.5,
-   "high": 16.5,
-   "avg": 16.5,
-   "freight": "F.O.B.",
-   "use": "Stables"
   },
   {
    "region": "Northeast",
@@ -364,58 +273,6 @@
   },
   {
    "region": "Northeast",
-   "hay": "Alfalfa/Orchard Mix",
-   "quality": "Premium",
-   "package": "Small Square Bundled",
-   "sale": "Ask",
-   "unit": "Per Bundle",
-   "low": 340.0,
-   "high": 340.0,
-   "avg": null,
-   "freight": "F.O.B.",
-   "use": "Retail"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Brome Grass",
-   "quality": "",
-   "package": "Large Round",
-   "sale": "Ask",
-   "unit": "Per Bale",
-   "low": 250.0,
-   "high": 250.0,
-   "avg": null,
-   "freight": "F.O.B.",
-   "use": "Retail"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Brome Grass",
-   "quality": "",
-   "package": "Medium Square 3x3",
-   "sale": "Ask",
-   "unit": "Per Bale",
-   "low": 175.0,
-   "high": 175.0,
-   "avg": null,
-   "freight": "F.O.B.",
-   "use": "Retail"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Brome Grass",
-   "quality": "",
-   "package": "Small Square Bundled",
-   "sale": "Ask",
-   "unit": "Per Bale",
-   "low": 14.5,
-   "high": 14.5,
-   "avg": null,
-   "freight": "F.O.B.",
-   "use": "Retail"
-  },
-  {
-   "region": "Northeast",
    "hay": "Brome Grass",
    "quality": "Fair/Good",
    "package": "Large Square 3x4",
@@ -456,12 +313,12 @@
   {
    "region": "Northeast",
    "hay": "Grass",
-   "quality": "Utility",
-   "package": "Medium Square 3x3",
+   "quality": "Utility/Fair",
+   "package": "Large Square 3x4",
    "sale": "Ask",
    "unit": "Per Bale",
-   "low": 145.0,
-   "high": 145.0,
+   "low": 195.0,
+   "high": 195.0,
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
@@ -491,58 +348,6 @@
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Mixed Grass",
-   "quality": "Premium",
-   "package": "Medium Square 3x3",
-   "sale": "Ask",
-   "unit": "Per Bale",
-   "low": 205.0,
-   "high": 205.0,
-   "avg": null,
-   "freight": "F.O.B.",
-   "use": "Retail"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Mixed Grass",
-   "quality": "Premium",
-   "package": "Medium Square 3x3",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 180.0,
-   "high": 180.0,
-   "avg": 180.0,
-   "freight": "F.O.B.",
-   "use": "Stables"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Mixed Grass",
-   "quality": "Premium",
-   "package": "Small Square",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 16.75,
-   "high": 16.75,
-   "avg": 16.75,
-   "freight": "F.O.B.",
-   "use": "Stables"
-  },
-  {
-   "region": "Northeast",
-   "hay": "Mixed Grass",
-   "quality": "Premium",
-   "package": "Small Square",
-   "sale": "Trade",
-   "unit": "Per Bale",
-   "low": 16.25,
-   "high": 16.25,
-   "avg": 16.25,
-   "freight": "F.O.B.",
-   "use": "Stables"
   },
   {
    "region": "Northeast",
@@ -579,6 +384,45 @@
    "unit": "Per Bundle",
    "low": 350.0,
    "high": 350.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": "Retail"
+  },
+  {
+   "region": "Northeast",
+   "hay": "Orchard Grass",
+   "quality": "Premium",
+   "package": "Small Square Bundled",
+   "sale": "Ask",
+   "unit": "Per Bundle",
+   "low": 360.0,
+   "high": 360.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": "Retail"
+  },
+  {
+   "region": "Northeast",
+   "hay": "Sainfoin",
+   "quality": "Premium",
+   "package": "Medium Square 3x3",
+   "sale": "Ask",
+   "unit": "Per Bale",
+   "low": 210.0,
+   "high": 210.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": "Retail"
+  },
+  {
+   "region": "Northeast",
+   "hay": "Sainfoin Mix",
+   "quality": "Premium",
+   "package": "Medium Square 3x3",
+   "sale": "Ask",
+   "unit": "Per Bale",
+   "low": 210.0,
+   "high": 210.0,
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
@@ -664,7 +508,7 @@
   {
    "region": "Southeast",
    "hay": "Alfalfa",
-   "quality": "Premium/Supreme",
+   "quality": "Fair/Good",
    "package": "Large Square 3x4",
    "sale": "Trade",
    "unit": "Per Ton",
@@ -690,13 +534,26 @@
   {
    "region": "Southeast",
    "hay": "Sudan",
+   "quality": "Fair/Good",
+   "package": "Large Round",
+   "sale": "Trade",
+   "unit": "Per Ton",
+   "low": 180.0,
+   "high": 184.0,
+   "avg": 180.6,
+   "freight": "F.O.B.",
+   "use": "Farm/Ranch"
+  },
+  {
+   "region": "Southeast",
+   "hay": "Sudan",
    "quality": "Utility",
    "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Ton",
-   "low": 150.0,
-   "high": 150.0,
-   "avg": 150.0,
+   "low": 125.0,
+   "high": 125.0,
+   "avg": 125.0,
    "freight": "F.O.B.",
    "use": "Farm/Ranch"
   },
@@ -717,6 +574,19 @@
    "region": "Northeast",
    "hay": "Wheat",
    "quality": "",
+   "package": "Large Square",
+   "sale": "Ask",
+   "unit": "Per Bale",
+   "low": 105.0,
+   "high": 105.0,
+   "avg": null,
+   "freight": "F.O.B.",
+   "use": "Retail"
+  },
+  {
+   "region": "Northeast",
+   "hay": "Wheat",
+   "quality": "",
    "package": "Small Square",
    "sale": "Ask",
    "unit": "Per Bale",
@@ -725,20 +595,7 @@
    "avg": null,
    "freight": "F.O.B.",
    "use": "Retail"
-  },
-  {
-   "region": "Southeast",
-   "hay": "Barley",
-   "quality": "",
-   "package": "Large Square",
-   "sale": "Contract (Trade)",
-   "unit": "Per Ton",
-   "low": 160.0,
-   "high": 160.0,
-   "avg": 160.0,
-   "freight": "Delivered",
-   "use": "Feedlot"
   }
  ],
- "actualizado": "2026-12-17T15:03:04+00:00"
+ "actualizado": "2026-12-17T18:09:50+00:00"
 }
