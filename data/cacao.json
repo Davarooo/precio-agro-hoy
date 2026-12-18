@@ -1,7 +1,7 @@
 {
  "producto": "cacao",
  "fecha": "2026-12-17",
- "actualizado": "2026-12-18T14:22:48+00:00",
+ "actualizado": "2026-12-18T14:41:10+00:00",
  "fuente": "Futuros de cacao en la Bolsa de Nueva York (ICE) y tasas de cambio, vía CNBC",
  "contrato": "Cocoa (Mar'27)",
  "usd_tonelada": 5398.0,
@@ -16,7 +16,7 @@
   },
   "peru": {
    "moneda": "PEN",
-   "tasa": 3.4743,
+   "tasa": 3.4741,
    "unidad": "kilo",
    "kg_unidad": 1.0,
    "precio_kilo": 18.75,
@@ -32,11 +32,11 @@
   },
   "colombia": {
    "moneda": "COP",
-   "tasa": 3456.64,
+   "tasa": 3450.64,
    "unidad": "kilo",
    "kg_unidad": 1.0,
-   "precio_kilo": 18658.94,
-   "precio_unidad": 18658.94
+   "precio_kilo": 18626.55,
+   "precio_unidad": 18626.55
   }
  },
  "variacion_usd_tonelada": 203.0,
