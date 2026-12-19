@@ -377,19 +377,19 @@
    "state": "Oregon",
    "path": "oregon",
    "slug": 3057,
-   "week_start": "2026-11-30",
-   "published": "2026-12-04",
+   "week_start": "2026-12-14",
+   "published": "2026-12-18",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
      "median": 240.0,
      "low": 225.0,
-     "high": 255.0,
+     "high": 350.0,
      "rows": 9
     },
     "grass_ton": {
-     "median": 250.0,
-     "low": 180.0,
+     "median": 200.0,
+     "low": 155.0,
      "high": 300.0,
      "rows": 3
     },
@@ -542,5 +542,5 @@
    }
   }
  ],
- "actualizado": "2026-12-18T21:10:44+00:00"
+ "actualizado": "2026-12-19T00:02:47+00:00"
 }
