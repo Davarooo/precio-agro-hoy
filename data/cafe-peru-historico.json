@@ -154,5 +154,11 @@
   "usc_libra": 280.4,
   "PEN": 3.4913,
   "precio_quintal": 992.79
+ },
+ {
+  "fecha": "2026-12-23",
+  "usc_libra": 295.45,
+  "PEN": 3.4889,
+  "precio_quintal": 1045.36
  }
 ]
