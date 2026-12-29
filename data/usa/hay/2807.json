@@ -3,9 +3,9 @@
  "path": "iowa",
  "slug": 2807,
  "report_title": "Iowa Direct Hay Report",
- "week_start": "2026-12-14",
- "week_end": "2026-12-18",
- "published": "2026-12-15",
+ "week_start": "2026-12-28",
+ "week_end": "2027-01-01",
+ "published": "2026-12-29",
  "stale": false,
  "narrative": "",
  "source": "USDA AMS Market News",
@@ -33,7 +33,7 @@
    "median": 85.0,
    "low": 85.0,
    "high": 85.0,
-   "rows": 1
+   "rows": 2
   }
  },
  "rows": [
@@ -144,13 +144,13 @@
   {
    "region": "",
    "hay": "Grass",
-   "quality": "Premium",
-   "package": "Medium Square 3x3",
+   "quality": "Good",
+   "package": "Large Round",
    "sale": "Trade",
    "unit": "Per Bale",
-   "low": 120.0,
-   "high": 120.0,
-   "avg": 120.0,
+   "low": 85.0,
+   "high": 85.0,
+   "avg": 85.0,
    "freight": "F.O.B.",
    "use": ""
   },
@@ -187,9 +187,9 @@
    "package": "Large Square",
    "sale": "Trade",
    "unit": "Per Bale",
-   "low": 60.0,
-   "high": 60.0,
-   "avg": 60.0,
+   "low": 40.0,
+   "high": 40.0,
+   "avg": 40.0,
    "freight": "F.O.B.",
    "use": ""
   },
@@ -233,5 +233,5 @@
    "use": ""
   }
  ],
- "actualizado": "2026-12-29T12:14:24+00:00"
+ "actualizado": "2026-12-29T15:02:41+00:00"
 }

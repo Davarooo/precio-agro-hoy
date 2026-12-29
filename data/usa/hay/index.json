@@ -121,8 +121,8 @@
    "state": "Iowa",
    "path": "iowa",
    "slug": 2807,
-   "week_start": "2026-12-14",
-   "published": "2026-12-15",
+   "week_start": "2026-12-28",
+   "published": "2026-12-29",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
@@ -147,7 +147,7 @@
      "median": 85.0,
      "low": 85.0,
      "high": 85.0,
-     "rows": 1
+     "rows": 2
     }
    }
   },
@@ -542,5 +542,5 @@
    }
   }
  ],
- "actualizado": "2026-12-29T12:14:37+00:00"
+ "actualizado": "2026-12-29T15:02:56+00:00"
 }
