@@ -208,8 +208,8 @@
    "state": "Missouri",
    "path": "missouri",
    "slug": 2929,
-   "week_start": "2026-12-14",
-   "published": "2026-12-17",
+   "week_start": "2026-12-28",
+   "published": "2026-12-31",
    "stale": false,
    "summary": {
     "alfalfa_ton": {
@@ -542,5 +542,5 @@
    }
   }
  ],
- "actualizado": "2026-12-31T15:13:44+00:00"
+ "actualizado": "2026-12-31T18:07:52+00:00"
 }

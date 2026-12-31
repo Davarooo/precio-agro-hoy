@@ -3,11 +3,11 @@
  "path": "missouri",
  "slug": 2929,
  "report_title": "Missouri Direct Hay Report",
- "week_start": "2026-12-14",
- "week_end": "2026-12-18",
- "published": "2026-12-17",
+ "week_start": "2026-12-28",
+ "week_end": "2027-01-01",
+ "published": "2026-12-31",
  "stale": false,
- "narrative": "Another round of snow passed over the state with some areas in the south central and southwest seeing some pretty good piles that have stuck around for a bit. The early start to the feeding season for most areas has led to some good demand for hay and some higher prices, especially for the higher quality hay. Supplies are moderate and so far, it isn't too difficult to locate hay, but many anticipate that it will become much more difficult in the next couple of months before the new growing season arrives. The Missouri Department of Agriculture has a hay directory at https://apps.mda.mo.gov/haydirectory or visit the University of Missouri Extension feed stuff finder at https://feedstufffinder.org",
+ "narrative": "Although there were a couple of early snows, there was no white Christmas this year. Above average temperatures have yet to prevent the ground from freezing. Not many years when you can see anhydrous going into the ground Christmas week as some farmers prepare for next year's corn crop. Although there has been enough moisture in a few areas to make a little mud, winter feeding thus far hasn't been too bad. A bit of a relief, as many started the feeding season very early because of the dry fall and lack of pastures. Hay supplies are moderate and demand is good, with prices steady to firm. The Missouri Department of Agriculture has a hay directory at https://apps.mda.mo.gov/haydirectory or visit the University of Missouri Extension feed stuff finder at https://feedstufffinder.org",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/2929",
  "summary": {
@@ -194,5 +194,5 @@
    "use": ""
   }
  ],
- "actualizado": "2026-12-31T15:13:33+00:00"
+ "actualizado": "2026-12-31T18:07:39+00:00"
 }
