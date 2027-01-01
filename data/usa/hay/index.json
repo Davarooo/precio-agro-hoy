@@ -316,7 +316,7 @@
    "slug": 2939,
    "week_start": "2026-11-16",
    "published": "2026-11-20",
-   "stale": false,
+   "stale": true,
    "summary": {
     "alfalfa_ton": {
      "median": 210.0,
@@ -408,7 +408,7 @@
    "slug": 3183,
    "week_start": "2026-11-16",
    "published": "2026-11-20",
-   "stale": false,
+   "stale": true,
    "summary": {
     "alfalfa_ton": {
      "median": 205.0,
@@ -542,5 +542,5 @@
    }
   }
  ],
- "actualizado": "2026-12-31T21:12:42+00:00"
+ "actualizado": "2027-01-01T00:01:54+00:00"
 }

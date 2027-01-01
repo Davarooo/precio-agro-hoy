@@ -6,7 +6,7 @@
  "week_start": "2026-11-16",
  "week_end": "2026-11-20",
  "published": "2026-11-20",
- "stale": false,
+ "stale": true,
  "narrative": "Very good demand for all classes and qualities of hay.  As the drought was severe and hay growth was greatly affected, especially grass hay, there is a much lighter supply of hay across the region.  Corn harvest has finished up, and corn stalk baling resumed this week as the sun and wind have allowed for better conditions to make corn stalk bales.  Usage of bedding has been high already this fall as the big rains in October and subsequent sloppy yard conditions required livestock operators to use quite a bit already.",
  "source": "USDA AMS Market News",
  "source_url": "https://mymarketnews.ams.usda.gov/viewReport/3183",
@@ -132,5 +132,5 @@
    "use": ""
   }
  ],
- "actualizado": "2026-12-31T21:12:30+00:00"
+ "actualizado": "2027-01-01T00:01:48+00:00"
 }
